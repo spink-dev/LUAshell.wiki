@@ -1,1 +1,1 @@
-Here you'll find Informations how to use the LUAshell releases.
+Here you'll find informations how to use the LUAshell releases.
